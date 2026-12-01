@@ -1,0 +1,82 @@
+# Dependencies & package managers
+node_modules/
+bower_components/
+.pnpm-store/
+
+# Build & bundler output
+dist/
+build/
+out/
+.cache/
+.parcel-cache/
+.vite/
+.turbo/
+graphify-out/
+
+# Logs & debug
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# IDE & editors
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# Test & coverage
+coverage/
+.nyc_output/
+test-results/
+playwright-report/
+playwright/.cache/
+
+# Temporary & backups
+tmp/
+temp/
+*.tmp
+*.bak
+*.orig
+
+# Archives (generated exports)
+*.zip
+*.7z
+*.tar.gz
+
+# Optional local scenario drafts (keep tracked `data/*.json` in repo)
+data/local/
+*.local.json
+
+.history/
+.cursor/
+.vscode/
+graphify-out/
+
+bm_demo.html
+bm_doc.md
